@@ -6,7 +6,7 @@ Generic Prometheus exporter chart
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | Richard Kosegi | <richard.kosegi@gmail.com> | <https://github.com/rkosegi> |
 
@@ -49,4 +49,3 @@ Generic Prometheus exporter chart
 | serviceMonitor.enabled | bool | `true` | Whether servicemonitor resource should be created |
 | serviceMonitor.endpoints | list | `[{"interval":"30s","port":"{{ .Values.service.targetPort }}"}]` | Endpoint configuration |
 | tolerations | list | `[]` | Pod's tolerations. |
-
